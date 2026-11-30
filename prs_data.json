@@ -1,0 +1,72 @@
+{
+  "107": {
+    "number": 107,
+    "title": "R28-T021: fix Question 43 tuple indexing bug, add explanation and aut\u2026",
+    "state": "open",
+    "merged": false,
+    "created_at": "2026-11-22T11:00:41Z",
+    "html_url": "https://github.com/S-AI-Projects/Python-programming-exercises/pull/107",
+    "body": "## Description\n\nThis PR implements the changes required for the assigned Task 1 in the Python Programming Exercises repository.\n\nThe implementation follows the requirements and acceptance criteria mentioned in the assigned GitHub issue.\n\n## Related Issue\n\nFixes #3\n\n## Type of Change\n\n- [x] Documentation\n- [ ] Bug Fix\n- [ ] New Feature\n- [ ] UI/UX Improvement\n- [ ] Performance Improvement\n- [ ] Tests\n- [ ] Refactoring / Maintenance\n- [ ] CI/CD\n\n## Changes Made\n\n- Implemented the changes specified in Issue #3.\n- Updated the relevant files according to the task requirements.\n- Followed the existing project structure and conventions.\n- Addressed the requirements mentioned in the Done when checklist.\n\n## Screenshots / Recordings\n\nNot applicable.\n\n## Testing\n\n- Tested the implementation locally.\n- Verified the changes against the issue requirements.\n- Checked for unintended modifications.\n\n## Checklist\n\n- [x] I have tested my changes locally.\n- [ ] I have added or updated tests, if needed.\n- [ ] I have updated documentation, if needed.\n- [x] I have followed the project's coding guidelines.\n- [x] I have run the relevant tests and checks.\n- [ ] I have addressed previous review feedback, if applicable.\n\n## Additional Notes\n\nThis PR is submitted as part of the S&AI assigned project coursework.\n\nThe changes are limited to the scope of the assigned issue.",
+    "head_ref": "student/e26b07f0634",
+    "base_ref": "master"
+  },
+  "108": {
+    "number": 108,
+    "title": "R28-T022: explain exact-match precondition, add boundary cases, and a\u2026",
+    "state": "open",
+    "merged": false,
+    "created_at": "2026-11-22T11:15:47Z",
+    "html_url": "https://github.com/S-AI-Projects/Python-programming-exercises/pull/108",
+    "body": "## Description\n\nThis PR improves Question 44 in the article **100+ Python challenging programming exercises for Python 3.md** as part of the assigned S&AI coursework.\n\nThe changes focus on improving the explanation and solution with appropriate smallest-input and boundary-case examples while preserving the original question numbering and published example.\n\n## Related Issue\n\nFixes #25\n\n## Type of Change\n\n- [ ] Bug Fix\n- [ ] New Feature\n- [ ] UI/UX Improvement\n- [ ] Performance Improvement\n- [x] Tests\n- [x] Documentation\n- [ ] Refactoring / Maintenance\n- [ ] CI/CD\n\n## Changes Made\n\n- Updated the explanation/solution for Question 44 only.\n- Preserved the original published example and output formatting.\n- Added the smallest supported input.\n- Added a valid boundary case with its precondition explained.\n- Created an automated checker at `work/R28-T022/check.py`.\n- Added evidence containing test inputs, expected and actual outputs, and tool versions.\n\n## Screenshots / Recordings\n\nNot applicable.\n\n## Testing\n\nExecuted the focused automated checker:\n\n`python3 work/R28-T022/check.py`\n\n- Verified the actual example extracted from the Markdown article.\n- Checked the smallest supported input.\n- Verified the boundary case.\n- Confirmed that incorrect results cause a non-zero exit status.\n\n## Checklist\n\n- [x] I have tested my changes locally.\n- [x] I have added or updated tests, if needed.\n- [x] I have updated documentation, if needed.\n- [x] I have followed the project's coding guidelines.\n- [x] I have run the relevant tests and checks.\n- [ ] I have addressed previous review feedback, if applicable.\n\n## Additional Notes\n\nThis contribution is limited to Question 44 and its focused validation.\n\nSupporting test evidence is available in `work/R28-T022/`.\n\nSubmitted as part of the S&AI assigned coursework for instructor review.",
+    "head_ref": "R28-T022",
+    "base_ref": "master"
+  },
+  "109": {
+    "number": 109,
+    "title": "R28-T023: compare class-based and functional methods, document object\u2026",
+    "state": "open",
+    "merged": false,
+    "created_at": "2026-11-22T11:27:18Z",
+    "html_url": "https://github.com/S-AI-Projects/Python-programming-exercises/pull/109",
+    "body": "## Description\n\nThis PR improves Question 53 in `100+ Python challenging programming exercises for Python 3.md` by explaining how the Rectangle class stores and accesses instance attributes.\n\nIt also compares the object-oriented approach with an independent functional alternative using the same input, highlighting the difference in object state, attribute storage and computation.\n\nThe changes include smallest supported and boundary inputs, along with an automated checker to validate the published example and comparison.\n\n## Related Issue\n\nFixes #26\n\n## Type of Change\n\n- [ ] Bug Fix\n- [ ] New Feature\n- [ ] UI/UX Improvement\n- [ ] Performance Improvement\n- [x] Tests\n- [x] Documentation\n- [ ] Refactoring / Maintenance\n- [ ] CI/CD\n\n## Changes Made\n\n- Improved the explanation of Question 53.\n- Explained how `__init__()` initializes the Rectangle object's attributes.\n- Explained how `self.length` and `self.width` are stored in the object's instance dictionary.\n- Demonstrated how `area()` accesses these attributes to calculate the area.\n- Added the smallest supported input: `Rectangle(1, 1)`, producing `1`.\n- Added a zero-dimension boundary case: `Rectangle(0, 0)`, producing `0`.\n- Compared the class-based implementation with an independent functional alternative using the same fixture `(2, 10)`.\n- Created `work/R28-T023/check.py` to extract and execute the actual published example.\n- Added evidence files containing test inputs, expected and actual outputs, tool versions and validation results.\n\n## Screenshots / Recordings\n\nNot applicable. This contribution involves Markdown documentation and automated command-line testing.\n\n## Testing\n\nExecuted:\n\n`python3 work/R28-T023/check.py`\n\nVerified:\n- Published example produces the expected output `20`.\n- Object attributes are correctly stored as `{'length': 2, 'width': 10}`.\n- Smallest supported input produces `1`.\n- Zero-dimension boundary case produces `0`.\n- Functional alternative produces the same result as the class-based implementation.\n- Deliberately incorrect results are detected.\n\nAlso executed:\n\n`python3 work/R28-T023/check.py --wrong`\n\nThe checker correctly failed with a non-zero exit code (1), confirming that incorrect results are rejected.\n\n## Checklist\n\n- [x] I have tested my changes locally.\n- [x] I have added or updated tests, if needed.\n- [x] I have updated documentation, if needed.\n- [x] I have followed the project's coding guidelines.\n- [x] I have run the relevant tests and checks.\n- [ ] I have addressed previous review feedback, if applicable.\n\n## Additional Notes\n\n- Changes are limited to Question 53 and its supporting validation evidence.\n- Automated checker and test evidence are available in `work/R28-T023/`.\n- Commit: `1d40a63468aa2ebc3336a7ad9a086d257cc3ca87`\n- Branch: `R28-T023`\n- Submitted as part of the S&AI assigned coursework for instructor review.",
+    "head_ref": "R28-T023",
+    "base_ref": "master"
+  },
+  "110": {
+    "number": 110,
+    "title": "R28-T024: explain map iterator invariant and domain bounds for Questi\u2026",
+    "state": "open",
+    "merged": false,
+    "created_at": "2026-11-22T11:41:40Z",
+    "html_url": "https://github.com/S-AI-Projects/Python-programming-exercises/pull/110",
+    "body": "## Description\n\nImproves the explanation for Question 49 in `100+ Python challenging programming exercises for Python 3.md`.\n\nClarifies that in Python 3, `map()` returns a lazy iterator and that `print(squaredNumbers)` displays the map object representation rather than the evaluated square values.\n\nExplains the input domain, the transformation performed by the lambda function, and the invariant governing the generated values. Also adds bounded domain examples and an automated checker.\n\n## Related Issue\n\nFixes #27\n\n## Type of Change\n\n- [ ] Bug Fix\n- [ ] New Feature\n- [ ] UI/UX Improvement\n- [ ] Performance Improvement\n- [x] Tests\n- [x] Documentation\n- [ ] Refactoring / Maintenance\n- [ ] CI/CD\n\n## Changes Made\n\n- Updated Question 49 only in `100+ Python challenging programming exercises for Python 3.md`.\n- Clarified the difference between the map iterator object and its evaluated values.\n- Explained the transformation `y = x\u00b2` for inputs from `range(1, 21)`.\n- Documented the invariant that every generated value is the square of its corresponding input.\n- Added smallest, zero-boundary, and empty-domain demonstrations.\n- Created `work/R28-T024/check.py`, which extracts and tests the actual published example.\n- Added six bounded domain variations.\n- Added a deliberate failure mode to verify that incorrect results are rejected.\n- Added supporting evidence files:\n  - `inputs.json`\n  - `expected_vs_actual.txt`\n  - `tool_versions.txt`\n  - `evidence.txt`\n  - `failing_check_output.txt`\n\n## Screenshots / Recordings\n\nN/A. This contribution involves Markdown documentation and command-line tests.\n\n## Testing\n\n**Standard test:**\n```bash\npython3 work/R28-T024/check.py\n```\n- Published example executed successfully.\n- Confirmed that `print(squaredNumbers)` displays the map iterator object.\n- Verified the `map` type and the 20 generated square values.\n- Verified all six bounded domain variations.\n- Confirmed the invariant on the tested values.\n\n**Deliberate failure test:**\n```bash\npython3 work/R28-T024/check.py --wrong\n```\n- Incorrect expected output was rejected.\n- Exited with code 1, as expected.\n\n## Checklist\n\n- [x] I have tested my changes locally.\n- [x] I have added or updated tests, if needed.\n- [x] I have updated documentation, if needed.\n- [x] I have followed the project's coding guidelines.\n- [x] I have run the relevant tests and checks.\n- [ ] I have addressed previous review feedback, if applicable.\n\n## Additional Notes\n\n- Changes are restricted to Question 49 and the required task evidence.\n- The checker dynamically extracts the example from the Markdown source.\n- Commit: `d11855cea5d2fd2aaf9805fdad20d8a19bd9638d`\n- Branch: `R28-T024`",
+    "head_ref": "R28-T024",
+    "base_ref": "master"
+  },
+  "111": {
+    "number": 111,
+    "title": "R28 T025: Enhances Question 68 in 100+ Python challenging programming exercises for Python 3.md.",
+    "state": "open",
+    "merged": false,
+    "created_at": "2026-11-22T11:54:08Z",
+    "html_url": "https://github.com/S-AI-Projects/Python-programming-exercises/pull/111",
+    "body": "## Description\n\nEnhances Question 68 in `100+ Python challenging programming exercises for Python 3.md`.\n\nExplains how `EvenGenerator(n)` uses `yield` to lazily produce even numbers between 0 and `n`, the role of the loop counter `i`, and the termination condition `i <= n`.\n\nAlso includes a step-by-step explanation of the generator's state progression for the published input `10`, boundary cases, and an automated checker.\n\n## Related Issue\n\nFixes #28\n\n## Type of Change\n\n- [ ] Bug Fix\n- [ ] New Feature\n- [ ] UI/UX Improvement\n- [ ] Performance Improvement\n- [x] Tests\n- [x] Documentation\n- [ ] Refactoring / Maintenance\n- [ ] CI/CD\n\n## Changes Made\n\n- Updated Question 68 only in `100+ Python challenging programming exercises for Python 3.md`.\n- Explained how calling `EvenGenerator(n)` creates a generator iterator.\n- Clarified how `yield` pauses execution, produces a value, and preserves the generator's state until the next iteration.\n- Explained the loop counter, even-number condition, and termination condition.\n- Added a step-by-step state progression for `n = 10`.\n- Documented the smallest supported inputs, `n = 0` and `n = 1`.\n- Created `work/R28-T025/check.py`, which dynamically extracts and tests the actual published example.\n- Added tests for the published input, smallest inputs, and additional bounded variations (`n = 2`, `n = 5`, and `n = 12`).\n- Added a deliberate failure mode to verify that incorrect results are rejected.\n- Added supporting evidence files:\n  - `inputs.json`\n  - `expected_vs_actual.txt`\n  - `tool_versions.txt`\n  - `evidence.txt`\n  - `failing_check_output.txt`\n\n## Screenshots / Recordings\n\nN/A. This contribution involves Markdown documentation and command-line tests.\n\n## Testing\n\n**Standard test:**\n```bash\npython3 work/R28-T025/check.py\n```\n\nResults:\n- Published example (`n = 10`) matched the expected output: `0,2,4,6,8,10`.\n- Smallest inputs (`n = 0` and `n = 1`) passed.\n- Additional bounded variations (`n = 2`, `n = 5`, and `n = 12`) passed.\n- Generator behaviour and expected values were verified.\n- All checks passed with exit code 0.\n\n**Deliberate failure test:**\n```bash\npython3 work/R28-T025/check.py --wrong\n```\n\nResults:\n- Incorrect expected output was detected and rejected.\n- Exited with code 1, as expected.\n\n## Checklist\n\n- [x] I have tested my changes locally.\n- [x] I have added or updated tests, if needed.\n- [x] I have updated documentation, if needed.\n- [x] I have followed the project's coding guidelines.\n- [x] I have run the relevant tests and checks.\n- [ ] I have addressed previous review feedback, if applicable.\n\n## Additional Notes\n\n- Changes are restricted to Question 68 and the required task evidence.\n- The checker dynamically extracts the example from the Markdown source.\n- Task evidence is stored in `work/R28-T025/`.\n- Local branch: `student/e26b07f0634/R28-T025`.\n- Pushed remote branch: `R28-T025`.\n- Four commits were created for the documentation, checker, fixtures, and evidence.",
+    "head_ref": "R28-T025",
+    "base_ref": "master"
+  },
+  "112": {
+    "error": "HTTP Error 403: rate limit exceeded"
+  },
+  "114": {
+    "error": "HTTP Error 403: rate limit exceeded"
+  },
+  "115": {
+    "error": "HTTP Error 403: rate limit exceeded"
+  },
+  "116": {
+    "error": "HTTP Error 403: rate limit exceeded"
+  },
+  "117": {
+    "error": "HTTP Error 403: rate limit exceeded"
+  }
+}

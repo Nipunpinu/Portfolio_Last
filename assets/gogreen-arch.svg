@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-label="GO GREEN Proposed Architecture and Gamified Verification Lifecycle Diagram">
+  <defs>
+    <linearGradient id="bgGreenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7FAF6" />
+      <stop offset="100%" stop-color="#EFF5ED" />
+    </linearGradient>
+    <filter id="boxShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#30372F" flood-opacity="0.08" />
+    </filter>
+    <marker id="arrowG" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#405B46" />
+    </marker>
+  </defs>
+
+  <rect width="960" height="540" rx="16" fill="url(#bgGreenGrad)" stroke="#C6D8C4" stroke-width="2" />
+
+  <!-- Diagram Title -->
+  <g transform="translate(40, 36)">
+    <rect x="0" y="0" width="880" height="42" rx="8" fill="#DFEBDD" />
+    <text x="24" y="26" font-family="'Cormorant Garamond', serif" font-size="20" font-weight="700" fill="#30372F">GO GREEN — PROPOSED SOLUTION & VERIFICATION LIFECYCLE</text>
+    <text x="860" y="26" font-family="'Noto Sans JP', sans-serif" font-size="12" font-weight="600" fill="#405B46" text-anchor="end">SIH 2026 企画 • SYSTEM FLOW</text>
+  </g>
+
+  <!-- Step 1: Sustainable Actions -->
+  <g transform="translate(40, 100)" filter="url(#boxShadow)">
+    <rect width="195" height="380" rx="12" fill="#FFFFFF" stroke="#A8B69A" stroke-width="2" />
+    <rect width="195" height="36" rx="12" fill="#405B46" />
+    <rect y="24" width="195" height="12" fill="#405B46" />
+    <text x="97" y="23" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1. CITIZEN ACTIONS</text>
+
+    <!-- Sub-cards -->
+    <g transform="translate(14, 50)">
+      <rect width="167" height="55" rx="6" fill="#F4F8F4" stroke="#C8DBC6" stroke-width="1" />
+      <text x="12" y="20" font-family="'DM Sans', sans-serif" font-size="11.5" font-weight="700" fill="#30372F">Waste Management</text>
+      <text x="12" y="36" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">• Segregation at source</text>
+      <text x="12" y="48" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">• Plastic & e-waste recycling</text>
+    </g>
+
+    <g transform="translate(14, 115)">
+      <rect width="167" height="55" rx="6" fill="#F4F8F4" stroke="#C8DBC6" stroke-width="1" />
+      <text x="12" y="20" font-family="'DM Sans', sans-serif" font-size="11.5" font-weight="700" fill="#30372F">Low-Carbon Transit</text>
+      <text x="12" y="36" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">• Public bus & metro use</text>
+      <text x="12" y="48" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">• Urban cycling & walking</text>
+    </g>
+
+    <g transform="translate(14, 180)">
+      <rect width="167" height="55" rx="6" fill="#F4F8F4" stroke="#C8DBC6" stroke-width="1" />
+      <text x="12" y="20" font-family="'DM Sans', sans-serif" font-size="11.5" font-weight="700" fill="#30372F">Ecosystem Stewardship</text>
+      <text x="12" y="36" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">• Tree plantation drives</text>
+      <text x="12" y="48" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">• Community clean-ups</text>
+    </g>
+
+    <g transform="translate(14, 245)">
+      <rect width="167" height="55" rx="6" fill="#F4F8F4" stroke="#C8DBC6" stroke-width="1" />
+      <text x="12" y="20" font-family="'DM Sans', sans-serif" font-size="11.5" font-weight="700" fill="#30372F">Water & Energy</text>
+      <text x="12" y="36" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">• Rainwater harvesting</text>
+      <text x="12" y="48" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">• Household audits</text>
+    </g>
+
+    <g transform="translate(14, 310)">
+      <rect width="167" height="55" rx="6" fill="#EBF3EB" stroke="#A8B69A" stroke-width="1" />
+      <text x="12" y="20" font-family="'DM Sans', sans-serif" font-size="10.5" font-weight="700" fill="#405B46">Proposed Frontends</text>
+      <text x="12" y="36" font-family="'DM Sans', sans-serif" font-size="9.5" fill="#586857">Python (logic) + HTML/CSS</text>
+      <text x="12" y="48" font-family="'DM Sans', sans-serif" font-size="9.5" fill="#586857">Mobile web responsive</text>
+    </g>
+  </g>
+
+  <!-- Flow 1 -> 2 -->
+  <line x1="237" y1="290" x2="265" y2="290" stroke="#405B46" stroke-width="2" marker-end="url(#arrowG)" />
+
+  <!-- Step 2: Verification Mechanisms -->
+  <g transform="translate(270, 100)" filter="url(#boxShadow)">
+    <rect width="195" height="380" rx="12" fill="#FFFFFF" stroke="#A8B69A" stroke-width="2" />
+    <rect width="195" height="36" rx="12" fill="#58755B" />
+    <rect y="24" width="195" height="12" fill="#58755B" />
+    <text x="97" y="23" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2. VERIFICATION</text>
+
+    <!-- Sub-cards -->
+    <g transform="translate(14, 50)">
+      <rect width="167" height="70" rx="6" fill="#F4F8F4" stroke="#C8DBC6" stroke-width="1" />
+      <text x="12" y="20" font-family="'DM Sans', sans-serif" font-size="11.5" font-weight="700" fill="#30372F">QR Verification</text>
+      <text x="12" y="36" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">Scanned at recycling kiosks,</text>
+      <text x="12" y="48" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">metro transit gates, or</text>
+      <text x="12" y="60" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">collection stations.</text>
+    </g>
+
+    <g transform="translate(14, 130)">
+      <rect width="167" height="70" rx="6" fill="#F4F8F4" stroke="#C8DBC6" stroke-width="1" />
+      <text x="12" y="20" font-family="'DM Sans', sans-serif" font-size="11.5" font-weight="700" fill="#30372F">Authorized Partners</text>
+      <text x="12" y="36" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">Municipal workers,</text>
+      <text x="12" y="48" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">certified scrap dealers,</text>
+      <text x="12" y="60" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">and local NGOs.</text>
+    </g>
+
+    <g transform="translate(14, 210)">
+      <rect width="167" height="70" rx="6" fill="#F4F8F4" stroke="#C8DBC6" stroke-width="1" />
+      <text x="12" y="20" font-family="'DM Sans', sans-serif" font-size="11.5" font-weight="700" fill="#30372F">Organizers & Drives</text>
+      <text x="12" y="36" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">Event check-ins for</text>
+      <text x="12" y="48" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">tree plantation campaigns</text>
+      <text x="12" y="60" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">and riverbank clean-ups.</text>
+    </g>
+
+    <g transform="translate(14, 290)">
+      <rect width="167" height="75" rx="6" fill="#F4F8F4" stroke="#C8DBC6" stroke-width="1" />
+      <text x="12" y="20" font-family="'DM Sans', sans-serif" font-size="11.5" font-weight="700" fill="#30372F">Digital Evidence</text>
+      <text x="12" y="36" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">Geo-tagged & timestamped</text>
+      <text x="12" y="48" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">photo upload with fraud</text>
+      <text x="12" y="60" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">prevention checks.</text>
+    </g>
+  </g>
+
+  <!-- Flow 2 -> 3 -->
+  <line x1="467" y1="290" x2="495" y2="290" stroke="#405B46" stroke-width="2" marker-end="url(#arrowG)" />
+
+  <!-- Step 3: Gamification & Engine -->
+  <g transform="translate(500, 100)" filter="url(#boxShadow)">
+    <rect width="195" height="380" rx="12" fill="#FFFFFF" stroke="#A8B69A" stroke-width="2" />
+    <rect width="195" height="36" rx="12" fill="#78866B" />
+    <rect y="24" width="195" height="12" fill="#78866B" />
+    <text x="97" y="23" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">3. ENGINE & TRACKING</text>
+
+    <!-- Sub-cards -->
+    <g transform="translate(14, 50)">
+      <rect width="167" height="70" rx="6" fill="#FAF8F3" stroke="#DCD6C8" stroke-width="1" />
+      <text x="12" y="20" font-family="'DM Sans', sans-serif" font-size="11.5" font-weight="700" fill="#30372F">Points & Levels</text>
+      <text x="12" y="36" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">Earn 'EcoCredits' based on</text>
+      <text x="12" y="48" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">verified action weight &</text>
+      <text x="12" y="60" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">frequency tiers.</text>
+    </g>
+
+    <g transform="translate(14, 130)">
+      <rect width="167" height="70" rx="6" fill="#FAF8F3" stroke="#DCD6C8" stroke-width="1" />
+      <text x="12" y="20" font-family="'DM Sans', sans-serif" font-size="11.5" font-weight="700" fill="#30372F">Impact Quantification</text>
+      <text x="12" y="36" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">Calculates CO₂ reduction (kg),</text>
+      <text x="12" y="48" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">water saved (liters), and</text>
+      <text x="12" y="60" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">plastic diverted from landfills.</text>
+    </g>
+
+    <g transform="translate(14, 210)">
+      <rect width="167" height="70" rx="6" fill="#FAF8F3" stroke="#DCD6C8" stroke-width="1" />
+      <text x="12" y="20" font-family="'DM Sans', sans-serif" font-size="11.5" font-weight="700" fill="#30372F">Leaderboards</text>
+      <text x="12" y="36" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">Neighborhood, college,</text>
+      <text x="12" y="48" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">and city-level friendly</text>
+      <text x="12" y="60" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">sustainability rankings.</text>
+    </g>
+
+    <g transform="translate(14, 290)">
+      <rect width="167" height="75" rx="6" fill="#FAF8F3" stroke="#DCD6C8" stroke-width="1" />
+      <text x="12" y="20" font-family="'DM Sans', sans-serif" font-size="11.5" font-weight="700" fill="#30372F">Accountability</text>
+      <text x="12" y="36" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">Streak trackers, goal setting,</text>
+      <text x="12" y="48" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">and community-wide</text>
+      <text x="12" y="60" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">challenge participation.</text>
+    </g>
+  </g>
+
+  <!-- Flow 3 -> 4 -->
+  <line x1="697" y1="290" x2="725" y2="290" stroke="#405B46" stroke-width="2" marker-end="url(#arrowG)" />
+
+  <!-- Step 4: Real-World Rewards & Ecosystem -->
+  <g transform="translate(730, 100)" filter="url(#boxShadow)">
+    <rect width="190" height="380" rx="12" fill="#FFFFFF" stroke="#927B62" stroke-width="2" />
+    <rect width="190" height="36" rx="12" fill="#927B62" />
+    <rect y="24" width="190" height="12" fill="#927B62" />
+    <text x="95" y="23" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">4. REWARDS & IMPACT</text>
+
+    <!-- Sub-cards -->
+    <g transform="translate(12, 50)">
+      <rect width="166" height="70" rx="6" fill="#FDFBF7" stroke="#E2D9CC" stroke-width="1" />
+      <text x="10" y="20" font-family="'DM Sans', sans-serif" font-size="11.5" font-weight="700" fill="#30372F">Business Rewards</text>
+      <text x="10" y="36" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">Discounts at eco-stores,</text>
+      <text x="10" y="48" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">subsidized transit passes,</text>
+      <text x="10" y="60" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">and zero-waste coupons.</text>
+    </g>
+
+    <g transform="translate(12, 130)">
+      <rect width="166" height="70" rx="6" fill="#FDFBF7" stroke="#E2D9CC" stroke-width="1" />
+      <text x="10" y="20" font-family="'DM Sans', sans-serif" font-size="11.5" font-weight="700" fill="#30372F">Civic Recognition</text>
+      <text x="10" y="36" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">Badges of Honour &</text>
+      <text x="10" y="48" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">Certificates from municipal</text>
+      <text x="10" y="60" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">sustainability councils.</text>
+    </g>
+
+    <g transform="translate(12, 210)">
+      <rect width="166" height="70" rx="6" fill="#FDFBF7" stroke="#E2D9CC" stroke-width="1" />
+      <text x="10" y="20" font-family="'DM Sans', sans-serif" font-size="11.5" font-weight="700" fill="#30372F">Community Circles</text>
+      <text x="10" y="36" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">Collaborative neighborhood</text>
+      <text x="10" y="48" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">drives fostering shared</text>
+      <text x="10" y="60" font-family="'DM Sans', sans-serif" font-size="10" fill="#586857">environmental pride.</text>
+    </g>
+
+    <g transform="translate(12, 290)">
+      <rect width="166" height="75" rx="6" fill="#FAF4EC" stroke="#C2B29F" stroke-width="1" />
+      <text x="10" y="20" font-family="'DM Sans', sans-serif" font-size="10.5" font-weight="700" fill="#927B62">Behavioral Research</text>
+      <text x="10" y="36" font-family="'DM Sans', sans-serif" font-size="9.5" fill="#586857">Blends intrinsic civic duty</text>
+      <text x="10" y="48" font-family="'DM Sans', sans-serif" font-size="9.5" fill="#586857">with extrinsic incentives for</text>
+      <text x="10" y="60" font-family="'DM Sans', sans-serif" font-size="9.5" fill="#586857">long-term habit formation.</text>
+    </g>
+  </g>
+
+  <!-- Bottom Annotation -->
+  <g transform="translate(40, 492)">
+    <text x="0" y="14" font-family="'DM Sans', sans-serif" font-size="11" font-weight="600" fill="#5B7A5C">Nipun's Role: Problem Research • Information Collection • Gamification Architecture Planning • Presentation to Judges</text>
+  </g>
+</svg>

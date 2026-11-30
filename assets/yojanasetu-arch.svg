@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-label="YojanaSetu System Architecture Diagram showing frontend, FastAPI backend, deterministic Python rule engine, relational database, and AI explanation assistant">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F0" />
+      <stop offset="100%" stop-color="#F2ECE0" />
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#30372F" flood-opacity="0.08" />
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#405B46" />
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#927B62" />
+    </marker>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="960" height="540" rx="16" fill="url(#bgGrad)" stroke="#D8CEBD" stroke-width="2" />
+
+  <!-- Diagram Header -->
+  <g transform="translate(40, 36)">
+    <rect x="0" y="0" width="880" height="42" rx="8" fill="#E8E2D2" />
+    <text x="24" y="26" font-family="'Cormorant Garamond', serif" font-size="20" font-weight="700" fill="#30372F">YOJANASETU — SYSTEM ARCHITECTURE BLUEPRINT</text>
+    <text x="860" y="26" font-family="'Noto Sans JP', sans-serif" font-size="12" font-weight="600" fill="#78866B" text-anchor="end">作品構成図 • ARCHITECTURE</text>
+  </g>
+
+  <!-- 1. Frontend Client Layer -->
+  <g transform="translate(40, 100)" filter="url(#cardShadow)">
+    <rect width="210" height="380" rx="12" fill="#FFFFFF" stroke="#A8B69A" stroke-width="2" />
+    <rect width="210" height="38" rx="12" fill="#405B46" />
+    <rect y="26" width="210" height="12" fill="#405B46" />
+    <text x="105" y="24" font-family="'DM Sans', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">1. CITIZEN FRONTEND</text>
+
+    <!-- Sub-boxes -->
+    <g transform="translate(15, 52)">
+      <rect width="180" height="65" rx="6" fill="#F7F5EE" stroke="#D3CBBB" stroke-width="1.5" />
+      <text x="12" y="22" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#30372F">Citizen Profile Intake</text>
+      <text x="12" y="40" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">Demographics, Income,</text>
+      <text x="12" y="54" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">State, Caste, Occupation</text>
+    </g>
+
+    <g transform="translate(15, 130)">
+      <rect width="180" height="65" rx="6" fill="#F7F5EE" stroke="#D3CBBB" stroke-width="1.5" />
+      <text x="12" y="22" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#30372F">Interactive Scheme Search</text>
+      <text x="12" y="40" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">Central & State filter,</text>
+      <text x="12" y="54" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">Keyword & Tag browsing</text>
+    </g>
+
+    <g transform="translate(15, 208)">
+      <rect width="180" height="75" rx="6" fill="#F7F5EE" stroke="#D3CBBB" stroke-width="1.5" />
+      <text x="12" y="22" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#30372F">Results & Explainability</text>
+      <text x="12" y="40" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">Eligibility Match Score,</text>
+      <text x="12" y="54" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">Document Checklist,</text>
+      <text x="12" y="68" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">Official Portal Deep Links</text>
+    </g>
+
+    <g transform="translate(15, 298)">
+      <rect width="180" height="65" rx="6" fill="#F5F9F6" stroke="#A8B69A" stroke-width="1" />
+      <text x="12" y="22" font-family="'DM Sans', sans-serif" font-size="11.5" font-weight="700" fill="#405B46">Tech: HTML5, CSS3</text>
+      <text x="12" y="40" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">Responsive mobile-first,</text>
+      <text x="12" y="54" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">Accessible form components</text>
+    </g>
+  </g>
+
+  <!-- Flow Arrow: Frontend -> Backend -->
+  <line x1="252" y1="210" x2="305" y2="210" stroke="#405B46" stroke-width="2.5" marker-end="url(#arrow)" />
+  <text x="280" y="200" font-family="'DM Sans', sans-serif" font-size="9" font-weight="700" fill="#405B46" text-anchor="middle">REST API</text>
+
+  <!-- 2. Backend Orchestration Layer (FastAPI) -->
+  <g transform="translate(310, 100)" filter="url(#cardShadow)">
+    <rect width="210" height="380" rx="12" fill="#FFFFFF" stroke="#A8B69A" stroke-width="2" />
+    <rect width="210" height="38" rx="12" fill="#58755B" />
+    <rect y="26" width="210" height="12" fill="#58755B" />
+    <text x="105" y="24" font-family="'DM Sans', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">2. FASTAPI BACKEND</text>
+
+    <!-- Sub-boxes -->
+    <g transform="translate(15, 52)">
+      <rect width="180" height="65" rx="6" fill="#F7F5EE" stroke="#D3CBBB" stroke-width="1.5" />
+      <text x="12" y="22" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#30372F">API Router & Validation</text>
+      <text x="12" y="40" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">Pydantic Schema Validation</text>
+      <text x="12" y="54" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">CORS, Rate Limiting, Auth</text>
+    </g>
+
+    <g transform="translate(15, 130)">
+      <rect width="180" height="75" rx="6" fill="#F7F5EE" stroke="#D3CBBB" stroke-width="1.5" />
+      <text x="12" y="22" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#30372F">Evaluation Dispatcher</text>
+      <text x="12" y="40" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">Splits evaluation into</text>
+      <text x="12" y="54" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#405B46" font-weight="700">1. Deterministic Engine</text>
+      <text x="12" y="68" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#927B62" font-weight="700">2. AI Assistance Layer</text>
+    </g>
+
+    <g transform="translate(15, 220)">
+      <rect width="180" height="65" rx="6" fill="#F7F5EE" stroke="#D3CBBB" stroke-width="1.5" />
+      <text x="12" y="22" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#30372F">Relational DB Connect</text>
+      <text x="12" y="40" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">SQLAlchemy ORM + Alembic</text>
+      <text x="12" y="54" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">Scheme Knowledge Base</text>
+    </g>
+
+    <g transform="translate(15, 298)">
+      <rect width="180" height="65" rx="6" fill="#F5F9F6" stroke="#A8B69A" stroke-width="1" />
+      <text x="12" y="22" font-family="'DM Sans', sans-serif" font-size="11.5" font-weight="700" fill="#405B46">Tech: Python 3.11+, Java</text>
+      <text x="12" y="40" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">FastAPI, SQLAlchemy,</text>
+      <text x="12" y="54" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">Modular Service Architecture</text>
+    </g>
+  </g>
+
+  <!-- Flow Arrows: Backend -> Engines -->
+  <!-- Top Branch: Deterministic Engine -->
+  <path d="M522 170 L585 170" fill="none" stroke="#405B46" stroke-width="2.5" marker-end="url(#arrow)" />
+  <!-- Bottom Branch: AI Engine -->
+  <path d="M522 360 L585 360" fill="none" stroke="#927B62" stroke-width="2.5" marker-end="url(#arrowAmber)" />
+
+  <!-- 3A. Deterministic Rule-Based Python Engine (TOP RIGHT) -->
+  <g transform="translate(590, 100)" filter="url(#cardShadow)">
+    <rect width="330" height="175" rx="12" fill="#FFFFFF" stroke="#405B46" stroke-width="2" />
+    <rect width="330" height="34" rx="12" fill="#405B46" />
+    <rect y="22" width="330" height="12" fill="#405B46" />
+    <text x="16" y="22" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">3A. DETERMINISTIC ELIGIBILITY ENGINE</text>
+    <text x="314" y="22" font-family="'Noto Sans JP', sans-serif" font-size="11" font-weight="500" fill="#DFEBEB" text-anchor="end">確定判定 (Rule-Based)</text>
+
+    <text x="16" y="54" font-family="'DM Sans', sans-serif" font-size="11" font-weight="700" fill="#30372F">100% Rule-Based Python Evaluation (Zero Hallucination)</text>
+    <text x="16" y="72" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">• Strict Boolean conditions: Age min/max, Annual Income ceiling</text>
+    <text x="16" y="88" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">• Domicile & Region requirements: Central vs State government schemes</text>
+    <text x="16" y="104" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">• Social & Employment category: Farmers, Students, Artisans, Seniors</text>
+    
+    <rect x="16" y="118" width="298" height="42" rx="6" fill="#F0F5F1" stroke="#A8B69A" stroke-width="1" />
+    <text x="24" y="134" font-family="'DM Sans', sans-serif" font-size="10.5" font-weight="700" fill="#405B46">Guaranteed Mathematical Accuracy</text>
+    <text x="24" y="148" font-family="'DM Sans', sans-serif" font-size="9.5" fill="#5A6658">Generates verified eligibility status, disqualified criteria reasons & checklist</text>
+  </g>
+
+  <!-- 3B. AI Assistant & Document Intelligence (BOTTOM RIGHT) -->
+  <g transform="translate(590, 290)" filter="url(#cardShadow)">
+    <rect width="330" height="190" rx="12" fill="#FFFFFF" stroke="#927B62" stroke-width="2" />
+    <rect width="330" height="34" rx="12" fill="#927B62" />
+    <rect y="22" width="330" height="12" fill="#927B62" />
+    <text x="16" y="22" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">3B. AI ASSISTANT & EXPLAINABILITY LAYER</text>
+    <text x="314" y="22" font-family="'Noto Sans JP', sans-serif" font-size="11" font-weight="500" fill="#FCEFD8" text-anchor="end">AI補助説明 (LLM)</text>
+
+    <text x="16" y="54" font-family="'DM Sans', sans-serif" font-size="11" font-weight="700" fill="#30372F">Natural Language Assistance & Translation</text>
+    <text x="16" y="72" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">• Translates complex gazette notifications into accessible plain language</text>
+    <text x="16" y="88" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">• Official OpenAI SDK integration for contextual guidance</text>
+    <text x="16" y="104" font-family="'DM Sans', sans-serif" font-size="10.5" fill="#5A6658">• Grounded source citations: Cites specific government clauses</text>
+    
+    <rect x="16" y="118" width="298" height="54" rx="6" fill="#FDF7EE" stroke="#D3CBBB" stroke-width="1" />
+    <text x="24" y="134" font-family="'DM Sans', sans-serif" font-size="10.5" font-weight="700" fill="#927B62">Crucial Architectural Boundary</text>
+    <text x="24" y="148" font-family="'DM Sans', sans-serif" font-size="9.5" fill="#5A6658">AI does NOT decide eligibility; it only clarifies, summarizes,</text>
+    <text x="24" y="160" font-family="'DM Sans', sans-serif" font-size="9.5" fill="#5A6658">and explains the deterministic engine's verified conclusions.</text>
+  </g>
+
+  <!-- Returning Synthesized Flow Arrow -->
+  <path d="M590 190 Q565 240 522 240" fill="none" stroke="#405B46" stroke-width="1.8" stroke-dasharray="4,3" />
+  <path d="M590 330 Q565 260 522 260" fill="none" stroke="#927B62" stroke-width="1.8" stroke-dasharray="4,3" />
+  <path d="M310 250 L254 250" fill="none" stroke="#30372F" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="282" y="265" font-family="'DM Sans', sans-serif" font-size="9" font-weight="700" fill="#30372F" text-anchor="middle">Verdict</text>
+
+  <!-- Architectural Principle Badge -->
+  <g transform="translate(40, 492)">
+    <text x="0" y="14" font-family="'DM Sans', sans-serif" font-size="11" font-weight="600" fill="#78866B">Key Design Principle: Strict decoupling between deterministic rule execution and probabilistic language explanation prevents algorithmic hallucinations.</text>
+  </g>
+</svg>

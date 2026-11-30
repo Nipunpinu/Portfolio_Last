@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Subtle minimalist Japanese countryside illustration">
+  <defs>
+    <linearGradient id="hillGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C2CDC0" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#DFE5DC" stop-opacity="0.4" />
+    </linearGradient>
+    <linearGradient id="hillGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A9B69A" />
+      <stop offset="100%" stop-color="#8C9B7C" />
+    </linearGradient>
+    <linearGradient id="hillGrad3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8C9B7C" />
+      <stop offset="100%" stop-color="#6F8060" />
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="640" height="460" rx="16" fill="#FBF9F4" stroke="#E5E1D7" stroke-width="1.5" />
+
+  <!-- Soft Morning Sun -->
+  <circle cx="480" cy="140" r="50" fill="#EAE4D2" opacity="0.6" />
+
+  <!-- Distant Mountain Silhouette (Minimalist Fujisan curve) -->
+  <path d="M220 250 L310 130 Q330 115 350 130 L440 250 Z" fill="url(#hillGrad1)" />
+  <!-- Snow Cap Minimal Curve -->
+  <path d="M310 130 Q330 115 350 130 L365 155 Q330 165 295 155 Z" fill="#FBF9F4" opacity="0.9" />
+
+  <!-- Distant Layer of Soft Mist & Hills -->
+  <path d="M-20 310 Q140 240 320 270 Q480 230 660 280 L660 480 L-20 480 Z" fill="#D3DCD0" opacity="0.5" />
+
+  <!-- Midground Rolling Hill -->
+  <path d="M-10 340 Q180 270 420 320 Q540 295 650 330 L650 480 L-10 480 Z" fill="url(#hillGrad2)" opacity="0.75" />
+
+  <!-- Minimal Japanese Countryside House (Minka) -->
+  <g transform="translate(360, 248)">
+    <!-- Base Platform -->
+    <rect x="25" y="80" width="130" height="20" fill="#8C7B68" opacity="0.8" rx="2" />
+    <rect x="35" y="48" width="110" height="34" fill="#EDE7DC" />
+    <!-- Pillars and Frames -->
+    <line x1="35" y1="48" x2="35" y2="82" stroke="#5D4F42" stroke-width="2.5" />
+    <line x1="72" y1="48" x2="72" y2="82" stroke="#5D4F42" stroke-width="2" />
+    <line x1="108" y1="48" x2="108" y2="82" stroke="#5D4F42" stroke-width="2" />
+    <line x1="145" y1="48" x2="145" y2="82" stroke="#5D4F42" stroke-width="2.5" />
+    <!-- Shoji Windows (Warm light accent) -->
+    <rect x="42" y="54" width="24" height="24" fill="#F4EBD9" stroke="#9E8D7A" stroke-width="1" />
+    <line x1="54" y1="54" x2="54" y2="78" stroke="#9E8D7A" stroke-width="0.8" />
+    <line x1="42" y1="66" x2="66" y2="66" stroke="#9E8D7A" stroke-width="0.8" />
+
+    <rect x="78" y="54" width="24" height="24" fill="#F4EBD9" stroke="#9E8D7A" stroke-width="1" />
+    <line x1="90" y1="54" x2="90" y2="78" stroke="#9E8D7A" stroke-width="0.8" />
+    <line x1="78" y1="66" x2="102" y2="66" stroke="#9E8D7A" stroke-width="0.8" />
+
+    <!-- Minimal Traditional Curved Roof -->
+    <path d="M10 48 Q30 28 85 16 Q140 28 170 48 Q90 40 10 48 Z" fill="#3D473E" />
+    <!-- Subtle Roof Ridge Line -->
+    <line x1="70" y1="18" x2="100" y2="18" stroke="#252C26" stroke-width="2.5" stroke-linecap="round" />
+  </g>
+
+  <!-- Foreground Slope -->
+  <path d="M-20 380 Q190 320 400 365 Q530 350 660 385 L660 480 L-20 480 Z" fill="url(#hillGrad3)" />
+
+  <!-- Minimal Japanese Pine Accents (Matsuba) -->
+  <g transform="translate(100, 280)">
+    <!-- Slender Trunk -->
+    <path d="M60 120 Q52 70 38 40" stroke="#4F4337" stroke-width="4.5" stroke-linecap="round" fill="none" />
+    <path d="M52 75 Q70 55 90 45" stroke="#4F4337" stroke-width="3" stroke-linecap="round" fill="none" />
+    <!-- Pine Foliage Clouds -->
+    <ellipse cx="32" cy="38" rx="28" ry="12" fill="#3E523F" />
+    <ellipse cx="90" cy="42" rx="24" ry="10" fill="#4B634D" />
+    <ellipse cx="48" cy="68" rx="20" ry="9" fill="#3E523F" />
+  </g>
+
+  <!-- A few birds in the distance -->
+  <g stroke="#667768" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.6">
+    <path d="M180 140 Q185 135 190 140 Q195 135 200 140" />
+    <path d="M205 152 Q209 148 213 152 Q217 148 221 152" />
+  </g>
+
+  <!-- Subtle Editorial Label -->
+  <text x="32" y="426" font-family="'DM Sans', sans-serif" font-size="11" font-weight="500" fill="#78866B" letter-spacing="0.08em">PEACEFUL COUNTRYSIDE • VISUAL IDENTITY</text>
+</svg>
